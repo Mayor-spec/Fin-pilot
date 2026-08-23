@@ -1,0 +1,6 @@
+{
+  "name": "FinPilot AI",
+  "description": "AI-powered personal finance assistant for Gen Z and Millennials to manage budgeting, track goals, and simulate purchasing decisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
